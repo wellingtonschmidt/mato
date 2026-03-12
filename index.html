@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futebol</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e6f2ff;
+            color: #003366;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            color: #0066cc;
+        }
+
+        img {
+            width: 300px;
+            height: auto;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            background-color: #cce6ff;
+            margin: 5px 0;
+            padding: 10px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: transform 0.2s;
+        }
+
+        li:hover {
+            transform: scale(1.05);
+            background-color: #99ccff;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 1.1em;
+            border: none;
+            border-radius: 8px;
+            background-color: #0066cc;
+            color: white;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #004d99;
+        }
+
+        #curiosidade {
+            margin-top: 20px;
+            font-style: italic;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+    <h1>Futebol</h1>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Soccer_ball.svg" alt="Bola de Futebol">
+    
+    <h2>Times famosos</h2>
+    <ul>
+        <li>Flamengo</li>
+        <li>Palmeiras</li>
+        <li>Santos</li>
+        <li>Barcelona</li>
+        <li>Real Madrid</li>
+    </ul>
+
+    <button onclick="mostrarCuriosidade()">Clique para uma curiosidade!</button>
+    <p id="curiosidade"></p>
+
+    <script>
+        const curiosidades = [
+            "O futebol é o esporte mais popular do mundo.",
+            "A primeira Copa do Mundo foi em 1930, no Uruguai.",
+            "Pelé marcou mais de 1.200 gols na carreira.",
+            "A maior vitória registrada foi de 149 x 0 na Escócia, em 1885.",
+            "O estádio Maracanã tem capacidade para mais de 78 mil pessoas."
+        ];
+
+        function mostrarCuriosidade() {
+            const indice = Math.floor(Math.random() * curiosidades.length);
+            document.getElementById('curiosidade').innerText = curiosidades[indice];
+        }
+    </script>
+</body>
+</html>
